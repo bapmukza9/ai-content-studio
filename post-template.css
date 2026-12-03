@@ -1,0 +1,13 @@
+body{margin:0;background:#f5f6f7;color:#30363b;font-family:'Malgun Gothic',sans-serif}
+.post-template{max-width:730px;margin:32px auto;padding:40px 34px;background:white;text-align:left;font-size:16px;line-height:1.75;word-break:keep-all;overflow-wrap:break-word}
+.post-template h1{font-size:28px;line-height:1.45;color:#253a38;margin:0 0 30px;font-weight:700}
+.post-template h2{font-size:22px;line-height:1.5;font-weight:700;margin:36px 0 16px;text-align:left;color:#253a38}
+.post-template p{margin:0 0 20px;line-height:1.75;text-align:left}
+.post-template figure{margin:24px 0 28px}.post-template img{display:block;max-width:100%;width:auto;height:auto;max-height:470px;object-fit:contain;margin:auto}
+.post-template figcaption{font-size:12px;color:#68737b;line-height:1.75;margin:10px 0 0;text-align:left}
+.post-template blockquote{margin:26px 0 32px;padding:18px 22px;background:#f3f7f6;border-left:3px solid #6c9d93;text-align:left}
+.post-template blockquote p{margin:0 0 7px}.post-template blockquote p:last-child{margin:0}
+.post-template hr{border:0;border-top:1px solid #dde3e5;margin:34px 0 22px}
+.post-template .post-references p{font-size:11px;line-height:1.75;color:#627079;margin:0 0 10px}
+.post-template a{color:#486962;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:650px){.post-template{margin:0;padding:28px 20px}.post-template h1{font-size:25px}}

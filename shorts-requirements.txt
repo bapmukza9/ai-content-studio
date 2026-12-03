@@ -1,0 +1,12 @@
+google-genai>=1,<3
+openai>=1,<3
+edge-tts>=7,<8
+fal-client>=0.7,<1
+moviepy==1.0.3
+numpy==1.26.4
+pillow==9.5.0
+scikit-image==0.22.0
+opencv-python==4.11.0.86
+rembg==2.0.61
+onnxruntime>=1.17,<2
+python-dotenv>=1,<2
